@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desofuscador de Código</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔓 Desofuscador de Código</h1>
+        <p>Pega código ofuscado (JavaScript, Python, etc.) y haz clic en desofuscar.</p>
+
+        <textarea id="inputCode" placeholder="Pega aquí el código ofuscado..."></textarea>
+
+        <div class="buttons">
+            <button id="desofuscarBtn">✨ Desofuscar</button>
+            <button id="limpiarBtn">🗑️ Limpiar</button>
+            <button id="copiarBtn">📋 Copiar resultado</button>
+        </div>
+
+        <h3>📄 Código desofuscado:</h3>
+        <div id="outputArea" contenteditable="true"></div>
+
+        <div class="info">
+            <p>⚠️ <strong>Nota:</strong> Este desofuscador intenta revertir evaluaciones dinámicas (<code>eval</code>, <code>Function</code>, <code>atob</code>).</p>
+            <p>No es mágico: funciona mejor con ofuscaciones simples de JavaScript.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+      </html>
